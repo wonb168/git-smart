@@ -3,10 +3,26 @@
 > **Smart Git workflows, one CLI away.**  
 > Clean branches, write perfect commits, catch secrets before they leak, and undo mistakes — all with a beautiful terminal UI.
 
+[![GitHub stars](https://img.shields.io/github/stars/wonb168/git-smart?style=social)](https://github.com/wonb168/git-smart)
 [![PyPI version](https://img.shields.io/pypi/v/git-smart)](https://pypi.org/project/git-smart/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-ff69b4)](https://github.com/sponsors/wonb168)
+
+<p align="center">
+  <a href="https://github.com/sponsors/wonb168">
+    <img src="https://img.shields.io/badge/💖_Sponsor_this_project-wonb168-ff69b4?style=for-the-badge" alt="Sponsor">
+  </a>
+</p>
+
+---
+
+## ⚡ Quick Install
+
+```bash
+pip install git+https://github.com/wonb168/git-smart.git
+```
+
+*PyPI package coming soon! Star the repo to get notified.*
 
 ---
 
