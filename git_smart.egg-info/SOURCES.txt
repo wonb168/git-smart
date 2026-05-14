@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+git_smart/__init__.py
+git_smart/cli.py
+git_smart.egg-info/PKG-INFO
+git_smart.egg-info/SOURCES.txt
+git_smart.egg-info/dependency_links.txt
+git_smart.egg-info/entry_points.txt
+git_smart.egg-info/requires.txt
+git_smart.egg-info/top_level.txt
+git_smart/commands/__init__.py
+git_smart/commands/clean.py
+git_smart/commands/commit.py
+git_smart/commands/guard.py
+git_smart/commands/undo.py

@@ -1,0 +1,40 @@
+[project]
+name = "git-smart"
+version = "1.0.0"
+description = "🧠 Smart Git workflows: conventional commits, secret scanning, branch cleanup, undo made easy"
+authors = [{ name = "Wonb", email = "wonb168@gmail.com" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = [
+    "rich>=13.0.0",
+    "click>=8.0.0",
+]
+keywords = ["git", "cli", "conventional-commits", "devtools", "security"]
+
+[project.scripts]
+git-smart = "git_smart.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/wonb168/git-smart"
+"Bug Reports" = "https://github.com/wonb168/git-smart/issues"
+"Say Thanks" = "https://github.com/sponsors/wonb168"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["git_smart*"]
